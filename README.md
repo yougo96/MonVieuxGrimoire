@@ -6,4 +6,5 @@
 
 
 ### Back
+- copier `back/.env.example` en `back/.env` et le remplir (`DB_URL` MongoDB, `JWT_KEY`)
 - `npm install` > `npm start`
